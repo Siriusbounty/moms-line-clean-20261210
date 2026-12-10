@@ -1,20 +1,18 @@
 #!/usr/bin/env python3
-"""Your Mom's Most Repeated Line — Sirius entry.
+"""One-line entry: your mom's most repeated line.
 
-One line, in Bahasa Indonesia, the way she actually says it:
-the fridge door, the electricity bill, and PLN.
+Writes the line to /output/entry.txt for the make.fun judge.
 """
 
 import os
 
-LINE = "Tutup pintu kulkasnya, listrik mahal \u2014 kamu kira mama ini PLN?"
-# One exact detail (PLN) beats any generic line about moms caring.
+LINE = "Tutup pintu kulkasnya, listrik mahal — kamu kira mama ini PLN?"
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as out:
-        out.write(LINE)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
